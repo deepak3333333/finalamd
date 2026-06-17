@@ -1,0 +1,6 @@
+SON Product: ANR (Automatic Neighbor Relation)
+Purpose: ANR automatically manages neighbor cell relations. It detects missing neighbor cells by analyzing User Equipment (UE) measurement reports and automatically inserts them, while pruning redundant or stale neighbors. This eliminates manual configuration errors.
+Supported Technology: 3G, 4G LTE, 5G NR.
+Benefits: Zero manual neighbor database maintenance, reduced handover drops, improved Accessibility and Retainability KPIs.
+Dependencies: UE Measurement Reports (MR), RSRP/RSRQ parameters, and Handover logs.
+Trigger Method: Threshold event (when handover drops cross 2% threshold) or Kafka stream event.

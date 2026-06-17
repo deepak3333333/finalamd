@@ -1,0 +1,7 @@
+SON Product: RSI Optimization (Root Sequence Index Optimization)
+Purpose: Root Sequence Index (RSI) is used for allocating preamble sequences in random access channels (RACH). Preamble collisions cause call setup failures and high RACH congestion. RSI Optimization computes optimal sequence ranges based on cell locations and distance matrices.
+Supported Technology: 4G LTE, 5G NR.
+Benefits: Decreased RACH congestion, high call setup success rate (CSSR), reduced latency during attach.
+Dependencies: Physical Cell Identifier (PCI) mapping, distance logs, and cell coordinates database.
+Workflow: Daily Scheduler runs calculation -> Candidate RSI generation -> Distance-bound validation -> XML configuration export -> Core Engine Commit.
+Troubleshooting: Ensure PM files contain complete RACH attempt counts. Verify cell latitudes and longitudes.

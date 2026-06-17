@@ -1,0 +1,7 @@
+SON Product: PCI Optimization (Physical Cell Identifier Optimization)
+Purpose: Physical Cell Identifier (PCI) conflicts, such as collision and confusion, lead to increased handover failures and high drop rates in LTE and 5G networks. The PCI Optimization application automatically plans and reassigns PCIs to cells to ensure zero collisions and confusion.
+Supported Technology: 4G LTE, 5G NR (New Radio).
+Benefits: Decreased connection drop rates, higher data throughput, reduced handover latency, and optimized physical layer synchronization.
+Dependencies: Neighbor Relation Database (NRD), Handover Statistics, and cell configuration tables.
+Trigger Workflow: Triggered via REST API or Scheduler. The pipeline executes: Data Collection -> Candidate Generation -> Conflict Validation -> Parameter Assignment -> Report Generation.
+Troubleshooting: If PCI reassignment fails, verify database locks or neighbor table inconsistencies. A common alarm is 'PCI Conflict Detected' severity Major.
